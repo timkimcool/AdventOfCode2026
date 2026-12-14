@@ -1,3 +1,4 @@
+import time
 from collections import defaultdict
 
 
@@ -158,5 +159,12 @@ def fillGrid(grid, graph, seen):
 
 
 if __name__ == "__main__":
-    print("answer part 1: ", part1())
-    print("answer part 2: ", part2())
+    start = time.perf_counter()
+    print("answer part 1:", part1())
+    end = time.perf_counter()
+    print(f"Part 1 elapsed: {end - start:.4f} seconds")
+
+    start = time.perf_counter()
+    print("answer part 2:", part2())
+    end = time.perf_counter()
+    print(f"Part 2 elapsed: {end - start:.4f} seconds")

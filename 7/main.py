@@ -1,3 +1,4 @@
+import time
 from collections import defaultdict
 
 
@@ -159,8 +160,15 @@ def initial_process(key, loc_map):
 
 
 if __name__ == "__main__":
-    print("answer part 1: ", part1())
-    print("answer part 2: ", part2())
+    start = time.perf_counter()
+    ans = part1()
+    end = time.perf_counter()
+    print("answer part 1:", ans, f"({end - start:.4f} seconds)")
+
+    start = time.perf_counter()
+    ans = part2()
+    end = time.perf_counter()
+    print("answer part 2:", ans, f"({end - start:.4f} seconds)")
 
 # extend the rules
 # -If a location is at specific coordinates, well then we know the coordinates.

@@ -1,3 +1,6 @@
+import time
+
+
 def part1():
     with open("input.txt", "r") as file:
 
@@ -11,5 +14,12 @@ def part2():
 
 
 if __name__ == "__main__":
-    print("answer part 1: ", part1())
-    print("answer part 2: ", part2())
+    start = time.perf_counter()
+    ans = part1()
+    end = time.perf_counter()
+    print("answer part 1:", ans, f"({end - start:.4f} seconds)")
+
+    start = time.perf_counter()
+    ans = part2()
+    end = time.perf_counter()
+    print("answer part 2:", ans, f"({end - start:.4f} seconds)")
